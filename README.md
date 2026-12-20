@@ -1,4 +1,3 @@
-
 ![howl_readme_header](https://github.com/user-attachments/assets/c117b2db-1d7b-48a8-921c-0631781c453f)
 
 <div align="left">
@@ -13,44 +12,44 @@ I do a little bit of programming and I'm still learning the basics. Currently fo
 
 <div>
   <a href="https://skillicons.dev">
-    <img src="https://go-skill-icons.vercel.app/api/icons?i=neovim,obsidian,latex,git,linux,jupyter,azure,docker" alt="My Tools"/>
+    <img src="https://skillicons.dev/icons?i=neovim,obsidian,latex,git,linux,azure,docker" alt="My Tools"/>
   </a>
 </div>
 
 <br clear="left"/>
 
+---
 
 ## My Current Journey
+
 <p align="center">
   I'm constantly learning and experimenting. Here's a glimpse of what I'm up to:
 </p>
-<br>
 
 <div align="center">
-
-![](https://github-readme-stats.vercel.app/api?username=SayyakuHajime&theme=catppuccin_mocha&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=SayyakuHajime&theme=catppuccin-mocha&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=SayyakuHajime&theme=catppuccin_mocha&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SayyakuHajime&theme=tokyonight" alt="GitHub Profile Activity" />
 </div>
 
-### Recent Activity & Contributions
+<br />
+
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SayyakuHajime&theme=mocha&hide_border=true&area=true" alt="Contribution Graph" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=SayyakuHajime&theme=catppuccin_mocha&hide_border=false&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SayyakuHajime&theme=catppuccin_mocha&hide_border=false&include_all_commits=true&count_private=true&layout=compact&hide=jupyter%20notebook" alt="Top Languages" />
 </div>
 
-
-
-## Languages & Tools
-<p align="center">
-  Here are some of the languages and tools I've been working with:
-</p>
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=c,cpp,java,js,ts,py,go,scala,html,css" alt="Programming Languages" />
-  </a>
-</p>
-
-
+<div align="center">
+  <img height="170" src="https://streak-stats.demolab.com?user=SayyakuHajime&theme=catppuccin-mocha&hide_border=false" alt="GitHub Streak" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=SayyakuHajime&theme=tokyonight&utcOffset=7" alt="Productive Time" />
+</div>
 
 ---
+
+## Languages & Toolbox
+
+| <p align="center">Languages</p> | <p align="center">Frameworks & Environment</p> |
+| :---: | :---: |
+| <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=py,kotlin,ts,js,c,cpp,rust,go,java,scala,html,css&perline=6" alt="Programming Languages" /></a> | <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=androidstudio,gradle,pytorch,sqlite,bash,docker,git,linux,neovim,obsidian,latex,azure&perline=6" alt="Frameworks and Environment" /></a> |
+
+<br />
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1e2e,50:313244,100:cba6f7&height=100&section=footer" alt="Footer Wave" />
